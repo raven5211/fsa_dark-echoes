@@ -1,3 +1,13 @@
+/**
+ * @typedef {Object} Episode
+ * @property {number} id - episode id
+ * @property {string} title - episode title
+ * @property {string} description - episode description
+ */
+
+/**
+ * @type {Episode[]}
+ */
 export const episodeList = [
   {
     id: 1,

@@ -1,0 +1,51 @@
+body {
+  background-color: black;
+  color: ghostwhite;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+main {
+  display: flex;
+  gap: 1rem;
+}
+
+h1 {
+  margin: 0;
+  font-weight: 800;
+}
+h2 {
+  margin: 0;
+  font-weight: 800;
+}
+h3 {
+  margin: 0;
+  font-weight: 800;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+}
+
+li {
+  list-style: none;
+  padding: 0.5rem;
+  width: 15rem;
+}
+
+li:hover {
+  background-color: #333333;
+  cursor: pointer;
+}
+
+li + li {
+  border-top: 1px solid #333333;
+}
+
+button {
+  width: 100%;
+  padding: 0.5rem;
+  background-color: ghostwhite;
+  border-radius: 0.25rem;
+  font-weight: 700;
+}
